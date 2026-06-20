@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico">
+    <title>Cuestionario Dinámico Profesional</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="../favicon.ico">
+</head>
+<body>
+
+    <div class="quiz-container" id="quiz-container">
+        <div id="start-screen" class="screen active">
+            <h1>Desafío de Conocimiento</h1>
+            <p>Preguntas con opciones totalmente aleatorias. ¡Buena suerte!</p>
+            <button id="start-btn" class="btn">Comenzar Cuestionario</button>
+        </div>
+
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-container">
+                    <span id="question-number">Pregunta 1 de 5</span>
+                    <div class="progress-bar"><div id="progress"></div></div>
+                </div>
+                <div class="timer" id="timer">15</div>
+            </div>
+
+            <h2 id="question-text">Aquí va la pregunta</h2>
+
+            <div class="options-container" id="options-container">
+                </div>
+
+            <div class="quiz-footer">
+                <button id="next-btn" class="btn hidden">Siguiente Pregunta</button>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <h2>¡Cuestionario Terminado!</h2>
+            <div class="score-box">
+                <p>Tu puntuación es:</p>
+                <div id="final-score">0 / 0</div>
+            </div>
+            <p id="result-message">¡Buen intento!</p>
+            <button id="restart-btn" class="btn">Reiniciar Cuestionario</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
